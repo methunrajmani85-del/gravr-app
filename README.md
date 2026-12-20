@@ -7,10 +7,10 @@
 GRAVR is a workout and food log for iPhone and Apple Watch. Tap to log a set, swap an exercise mid-session, see your week drawn in dots, and ask a coach that has read your log. No account, no ads, no tracking: your log lives on your iPhone and backs up to your own private iCloud.
 
 <p>
-<img src="docs/img/01-logger.jpg" width="24%" alt="Logging a set">
-<img src="docs/img/02-drop.jpg" width="24%" alt="The coach writing a drop set">
-<img src="docs/img/03-home.jpg" width="24%" alt="Home">
-<img src="docs/img/04-data.jpg" width="24%" alt="Data">
+<img src="docs/img/01-logger-sm.webp" width="24%" alt="Logging a set">
+<img src="docs/img/10-drop-sm.webp" width="24%" alt="The coach writing a drop set">
+<img src="docs/img/03-train-sm.webp" width="24%" alt="Train">
+<img src="docs/img/04-review-sm.webp" width="24%" alt="The weekly review">
 </p>
 
 ## Links

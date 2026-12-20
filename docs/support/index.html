@@ -1,39 +1,60 @@
-<!doctype html><html lang="en"><head><title>GRAVR support</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<style>
-:root{color-scheme:dark;--red:#ff241b;--line:#2a2a2a;--dim:#8e8e8e}
-body{margin:0;background:#000;color:#f2f2f2;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
-main.wide{max-width:920px}
-h1{font-size:34px;line-height:1.15;margin:0 0 6px}
-h2{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:40px 0 8px}
-h3{font-size:19px;line-height:1.3;margin:0 0 4px}
-p,li{color:#e6e6e6} .dim{color:var(--dim);font-size:14px}
-a{color:#fff} ul{padding-left:20px}
-.top{display:flex;align-items:center;gap:14px;margin-bottom:28px}
-.top img{width:56px;height:56px;border-radius:13px}
-.top span{font:700 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.24em;color:var(--dim)}
-.lede{max-width:620px}
-.get{display:inline-block;margin:18px 0 4px;padding:13px 22px;background:var(--red);color:#000;font:700 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border-radius:10px}
-.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
-.shots img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px}
-.grid div{padding:18px 0;border-top:1px solid var(--line)}
-.grid p{margin:0;font-size:16px}
-.box{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:12px}
-.box p{margin:0 0 10px}.box p:last-child{margin:0}
-.ver{display:flex;align-items:baseline;gap:14px;margin:44px 0 10px;padding-top:22px;border-top:1px solid var(--line)}
-.ver b{font:700 26px/1 ui-monospace,Menlo,monospace;letter-spacing:.04em}
-.ver span{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
-nav{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
-nav a{margin-right:18px;color:var(--dim)}
-@media (max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
-</style></head><body><main><div class="top"><img src="../img/icon.png" alt="GRAVR icon"><span>GRAVR</span></div><h1>Support</h1><p class="dim">Help with GRAVR, the lifting and food log for iPhone.</p>
-<h2>Ask a question or report a problem</h2>
-<p>Open an issue at <a href="https://github.com/methunrajmani85-del/gravr-app/issues">github.com/methunrajmani85-del/gravr-app/issues</a>. Say what you did, what you expected and what happened, and which iPhone and iOS version you use. Please do not post personal or health information.</p>
-<h2>Common questions</h2>
-<p><strong>My workouts are not on my new iPhone.</strong> Check that you are signed in to iCloud and that iCloud is on for GRAVR in Settings. You, then Data &amp; privacy, shows when the last backup ran.</p>
-<p><strong>How do I switch to pounds?</strong> You, then Athlete, then Weights in. Nothing in your log is changed.</p>
-<p><strong>How do I fix a set I typed wrong?</strong> Open the session from Data and tap Edit session.</p>
-<p><strong>Do I need to pay for AI?</strong> No. The coach works on its own on iPhones with Apple Intelligence, and everything else works with no AI at all. To have the coach change your plan and write your sets, add an AI service of your own in You, then Coach: its https address, model and your own key. That service bills you itself.</p>
-<p><strong>How do I see the intro or a guide again?</strong> Tap the ? at the top of a screen for its guide. The intro and the logger tour replay from You.</p>
-<p><strong>How do I delete my data?</strong> You, then Data &amp; privacy, then Erase everything. It removes your log from the iPhone and from your iCloud backup.</p><nav><a href="../">GRAVR</a><a href="../changelog/">Changelog</a><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GRAVR support</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Help with GRAVR, the lifting and food log for iPhone.">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:title" content="GRAVR support">
+<meta property="og:description" content="Help with GRAVR, the lifting and food log for iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://methunrajmani85-del.github.io/gravr-app/img/icon.png">
+<link rel="icon" href="../img/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="../" aria-label="GRAVR, home"><svg viewBox="0 0 456 100" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" transform="matrix(1 0 -.075 1 8 0)"><path d="M94 84Q94 98 84 98C75 98 76 91 71 93Q61 99 46 99C18 99 0 80 0 51C0 20 21 1 51 1C69 1 85 9 90 20C95 32 81 40 72 32C65 25 60 22 50 22C33 22 23 34 23 51C23 68 33 79 49 79C59 79 67 75 71 68Q74 63 68 63H57C42 63 43 44 57 44H80Q94 44 94 58Z"/><path d="M102 86V18Q102 2 118 2H148C170 2 184 13 184 34Q184 52 166 61Q163 63 167 67L176 76Q183 83 188 72L213 15Q219 1 231 1Q244 1 250 15L279 82C286 99 265 105 259 90L256 83Q254 78 248 78H214Q208 78 206 83C202 92 195 99 182 99C161 99 154 79 143 69Q139 65 131 65Q125 65 125 71V86C125 103 102 103 102 86ZM125 29V40Q125 46 131 46H145C156 46 161 42 161 34C161 26 156 22 145 22H132Q125 22 125 29ZM228 31L219 55Q217 60 222 60H240Q245 60 243 55L234 31Q231 23 228 31Z"/><path d="M261 18C255 1 276 -5 283 10L305 68Q308 76 311 68L334 10C340 -5 362 2 356 18L327 84Q321 99 308 99Q295 99 289 84Z"/><path d="M363 86V18Q363 2 379 2H409C431 2 445 13 445 34Q445 52 427 61Q424 63 428 67C435 74 437 76 444 79C458 85 451 103 436 98C416 92 412 77 404 69Q400 65 392 65Q386 65 386 71V86C386 103 363 103 363 86ZM386 29V40Q386 46 392 46H406C417 46 422 42 422 34C422 26 417 22 406 22H393Q386 22 386 29Z"/></g></svg></a>
+  <nav class="nav" aria-label="Pages"><a href="../changelog/">Changelog</a><a href="../privacy/">Privacy</a><a href="../support/" aria-current="page">Support</a><span class="nav__ind" aria-hidden="true"></span></nav>
+  <a class="btn btn--sm" href="https://apps.apple.com/app/id6832640010">Get GRAVR</a>
+</div></header>
+<main id="main" class="page">
+<div class="wrap">
+  <header class="page__head">
+    <h1 class="page-title">Support</h1>
+    <p class="page__sub">Help with GRAVR, the lifting and food log for iPhone.</p>
+  </header>
+
+  <section class="ask" aria-labelledby="ask-h">
+    <h2 id="ask-h">Ask a question or report a problem</h2>
+    <div class="ask__body prose">
+      <p>Open an issue at <a href="https://github.com/methunrajmani85-del/gravr-app/issues">github.com/methunrajmani85-del/gravr-app/issues</a>. Say what you did, what you expected and what happened, and which iPhone and iOS version you use. Please do not post personal or health information.</p>
+      <a class="btn btn--quiet" href="https://github.com/methunrajmani85-del/gravr-app/issues">Open an issue on GitHub</a>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Common questions</h2>
+    <dl>
+      <div class="qa"><dt>My workouts are not on my new iPhone.</dt><dd>Check that you are signed in to iCloud and that iCloud is on for GRAVR in Settings. You, then Data &amp; privacy, shows when the last backup ran.</dd></div>
+      <div class="qa"><dt>How do I switch to pounds?</dt><dd>You, then Athlete, then Weights in. Nothing in your log is changed.</dd></div>
+      <div class="qa"><dt>How do I fix a set I typed wrong?</dt><dd>Open the session from Data and tap Edit session.</dd></div>
+      <div class="qa"><dt>Do I need to pay for AI?</dt><dd>No. The coach works on its own on iPhones with Apple Intelligence, and everything else works with no AI at all. To have the coach change your plan and write your sets, add an AI service of your own in You, then Coach: its https address, model and your own key. That service bills you itself.</dd></div>
+      <div class="qa"><dt>How do I see the intro or a guide again?</dt><dd>Tap the ? at the top of a screen for its guide. The intro and the logger tour replay from You.</dd></div>
+      <div class="qa"><dt>How do I delete my data?</dt><dd>You, then Data &amp; privacy, then Erase everything. It removes your log from the iPhone and from your iCloud backup.</dd></div>
+    </dl>
+  </section>
+</div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <a class="brand" href="../" aria-label="GRAVR, home"><svg viewBox="0 0 456 100" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" transform="matrix(1 0 -.075 1 8 0)"><path d="M94 84Q94 98 84 98C75 98 76 91 71 93Q61 99 46 99C18 99 0 80 0 51C0 20 21 1 51 1C69 1 85 9 90 20C95 32 81 40 72 32C65 25 60 22 50 22C33 22 23 34 23 51C23 68 33 79 49 79C59 79 67 75 71 68Q74 63 68 63H57C42 63 43 44 57 44H80Q94 44 94 58Z"/><path d="M102 86V18Q102 2 118 2H148C170 2 184 13 184 34Q184 52 166 61Q163 63 167 67L176 76Q183 83 188 72L213 15Q219 1 231 1Q244 1 250 15L279 82C286 99 265 105 259 90L256 83Q254 78 248 78H214Q208 78 206 83C202 92 195 99 182 99C161 99 154 79 143 69Q139 65 131 65Q125 65 125 71V86C125 103 102 103 102 86ZM125 29V40Q125 46 131 46H145C156 46 161 42 161 34C161 26 156 22 145 22H132Q125 22 125 29ZM228 31L219 55Q217 60 222 60H240Q245 60 243 55L234 31Q231 23 228 31Z"/><path d="M261 18C255 1 276 -5 283 10L305 68Q308 76 311 68L334 10C340 -5 362 2 356 18L327 84Q321 99 308 99Q295 99 289 84Z"/><path d="M363 86V18Q363 2 379 2H409C431 2 445 13 445 34Q445 52 427 61Q424 63 428 67C435 74 437 76 444 79C458 85 451 103 436 98C416 92 412 77 404 69Q400 65 392 65Q386 65 386 71V86C386 103 363 103 363 86ZM386 29V40Q386 46 392 46H406C417 46 422 42 422 34C422 26 417 22 406 22H393Q386 22 386 29Z"/></g></svg></a>
+  <nav aria-label="Footer"><a href="../">GRAVR</a><a href="../changelog/">Changelog</a><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav>
+</div></footer>
+<script src="../assets/motion.js" defer></script>
+</body>
+</html>
