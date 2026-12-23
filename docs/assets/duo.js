@@ -1,5 +1,4 @@
-/* GRAVR home — iPhone Duo.
-   A real model of the device (assets/duo.bin: positions, normals, a material
+/* iPhone Duo, on the home page. A model of the device (assets/duo.bin: positions, normals, a material
    and a slab number per vertex) drawn with WebGL. The two slabs are separate
    in the model, so the cover slab is turned on the hinge here: 0 is closed
    with the cover display facing out, 1 is open flat. The cover and inner
@@ -7,7 +6,13 @@
    closes again on the way up. Without WebGL the section falls back to a still. */
 (() => {
   'use strict';
-  const GR = window.GRAVR, sec = document.querySelector('.duo');
+  const sec = document.querySelector('.duo');
+  const GR = {
+    reduced: () => matchMedia('(prefers-reduced-motion: reduce)').matches,
+    clamp: (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)),
+    lerp: (a, b, t) => a + (b - a) * t,
+    smooth: (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); },
+  };
   if (!sec) return;
   const stage = sec.querySelector('.duo__stage'), cv = sec.querySelector('.duo__gl');
   const fail = () => sec.classList.add('is-fallback');
@@ -17,18 +22,17 @@
   if (!gl) return fail();
   const gl2 = typeof WebGL2RenderingContext !== 'undefined' && gl instanceof WebGL2RenderingContext;
 
-  /* ---- the studio the device stands in: three soft lights and a dark floor ---- */
+  /* ---- the studio the device stands in: three soft white lights and a dark floor ---- */
   const ENV = `
     vec3 env(vec3 r, float rough){
       float w = mix(.05, .55, rough);
       float key  = smoothstep(.50 - w, .50 + w, r.y * .78 + r.z * .42);
       float left = smoothstep(.70 - w, .70 + w, -r.x * .92 + r.z * .22);
       float rim  = smoothstep(.78 - w, .78 + w, r.x * .88 - r.z * .25);
-      vec3 c = vec3(.03, .034, .045) + .15 * smoothstep(-1., 1., r.y);
-      c += vec3(1., .98, .95) * key * .95;
-      c += vec3(.76, .86, 1.) * left * .75;
-      c += vec3(.48, .71, 1.) * rim * .6;
-      c += vec3(.04, .08, .2) * smoothstep(.1, -.9, r.y) * .5;
+      vec3 c = vec3(.035) + .15 * smoothstep(-1., 1., r.y);
+      c += vec3(1., .99, .98) * key * .95;
+      c += vec3(.9, .91, .93) * left * .75;
+      c += vec3(.78, .8, .84) * rim * .6;
       return c;
     }`;
   const VS = `
@@ -54,7 +58,7 @@
       else if (m < 1.5) c = vec3(.003) + env(R, .04) * (.012 + .7 * fr);                                                     // cover glass
       else if (m < 2.5) c = vec3(.003) + env(N, 1.) * .006;                                                                   // matte black
       else if (m < 3.5) { vec3 b = vec3(.50, .485, .46); c = b * env(N, 1.) * .9 + env(R, .5) * .08 + env(R, .1) * fr * .3; } // back glass
-      else if (m < 4.5) c = vec3(.004, .005, .012) + env(R, .03) * (.07 + .9 * fr) * vec3(.8, .9, 1.);                       // lens
+      else if (m < 4.5) c = vec3(.004, .005, .012) + env(R, .03) * (.07 + .9 * fr) * vec3(.9, .92, .95);                    // lens
       else if (m < 5.5) c = env(R, .2) * vec3(.2, .2, .215) * 1.5 + vec3(.01);                                               // lens ring
       else if (m < 6.5) c = env(R, .08) * vec3(.82, .8, .76);                                                                // logo
       else if (m < 7.5) c = vec3(.7, .64, .46) * (.35 + .65 * nv);                                                           // flash

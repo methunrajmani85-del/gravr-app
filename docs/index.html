@@ -2,192 +2,164 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>GRAVR — Dot Matrix Lifting Log</title>
+<title>GRAVR, a lifting log for iPhone</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="GRAVR is a workout and food log for iPhone and Apple Watch. Log every set, beat last week. No account, no ads, no tracking.">
-<meta name="theme-color" content="#0B0B0C">
-<meta property="og:title" content="GRAVR — Dot Matrix Lifting Log">
-<meta property="og:description" content="GRAVR is a workout and food log for iPhone and Apple Watch. Log every set, beat last week. No account, no ads, no tracking.">
+<meta name="description" content="Log every set and see it done: your weight on the bar, the working muscles lit. With a coach that has read your log. Free for 14 days, then $9.99 once.">
+<meta name="theme-color" content="#08080a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1eee7" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="GRAVR, a lifting log for iPhone">
+<meta property="og:description" content="Log every set and see it done: your weight on the bar, the working muscles lit. With a coach that has read your log. Free for 14 days, then $9.99 once.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://methunrajmani85-del.github.io/gravr-app/img/icon.png">
-<link rel="icon" href="img/apple-touch-icon.png">
+<meta property="og:url" content="https://methunrajmani85-del.github.io/gravr-app/">
+<meta property="og:image" content="https://methunrajmani85-del.github.io/gravr-app/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://methunrajmani85-del.github.io/gravr-app/">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preload" href="img/01-logger.webp" as="image" type="image/webp">
+<link rel="preload" href="img/squat/dark/00.webp" as="image" type="image/webp" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="img/squat/light/00.webp" as="image" type="image/webp" media="(prefers-color-scheme: light)">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="wrap">
-  <a class="brand" href="./" aria-label="GRAVR, home"><svg viewBox="0 0 456 100" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" transform="matrix(1 0 -.075 1 8 0)"><path d="M94 84Q94 98 84 98C75 98 76 91 71 93Q61 99 46 99C18 99 0 80 0 51C0 20 21 1 51 1C69 1 85 9 90 20C95 32 81 40 72 32C65 25 60 22 50 22C33 22 23 34 23 51C23 68 33 79 49 79C59 79 67 75 71 68Q74 63 68 63H57C42 63 43 44 57 44H80Q94 44 94 58Z"/><path d="M102 86V18Q102 2 118 2H148C170 2 184 13 184 34Q184 52 166 61Q163 63 167 67L176 76Q183 83 188 72L213 15Q219 1 231 1Q244 1 250 15L279 82C286 99 265 105 259 90L256 83Q254 78 248 78H214Q208 78 206 83C202 92 195 99 182 99C161 99 154 79 143 69Q139 65 131 65Q125 65 125 71V86C125 103 102 103 102 86ZM125 29V40Q125 46 131 46H145C156 46 161 42 161 34C161 26 156 22 145 22H132Q125 22 125 29ZM228 31L219 55Q217 60 222 60H240Q245 60 243 55L234 31Q231 23 228 31Z"/><path d="M261 18C255 1 276 -5 283 10L305 68Q308 76 311 68L334 10C340 -5 362 2 356 18L327 84Q321 99 308 99Q295 99 289 84Z"/><path d="M363 86V18Q363 2 379 2H409C431 2 445 13 445 34Q445 52 427 61Q424 63 428 67C435 74 437 76 444 79C458 85 451 103 436 98C416 92 412 77 404 69Q400 65 392 65Q386 65 386 71V86C386 103 363 103 363 86ZM386 29V40Q386 46 392 46H406C417 46 422 42 422 34C422 26 417 22 406 22H393Q386 22 386 29Z"/></g></svg></a>
-  <nav class="nav" aria-label="Pages"><a href="changelog/">Changelog</a><a href="privacy/">Privacy</a><a href="support/">Support</a><span class="nav__ind" aria-hidden="true"></span></nav>
-  <a class="btn btn--sm" href="https://apps.apple.com/app/id6832640010">Get GRAVR</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="./" aria-label="GRAVR, home"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M50 4a46 46 0 1 0 0 92a46 46 0 1 0 0-92zM50 20a38 38 0 1 1 0 76a38 38 0 1 1 0-76z"/></svg><svg class="word" viewBox="0 -560 2148 800" aria-hidden="true"><g transform="scale(1 -1)"><path transform="translate(0 0)" d="M560 480V43Q560 -22 544.0 -74.5Q528 -127 494.5 -163.5Q461 -200 410.0 -220.0Q359 -240 289 -240Q260 -240 227.5 -235.0Q195 -230 163.5 -220.0Q132 -210 103.0 -195.0Q74 -180 51 -161L120 -68Q155 -101 199.0 -118.5Q243 -136 288 -136Q331 -136 360.5 -123.5Q390 -111 407.5 -89.0Q425 -67 432.5 -37.0Q440 -7 440 29V64H438Q412 29 371.5 10.5Q331 -8 281 -8Q227 -8 183.0 12.0Q139 32 108.5 66.0Q78 100 61.0 145.5Q44 191 44 242Q44 294 60.5 340.0Q77 386 107.5 420.0Q138 454 181.5 474.0Q225 494 279 494Q330 494 374.0 473.0Q418 452 444 408H446V480ZM304 396Q271 396 245.5 384.0Q220 372 202.5 351.5Q185 331 175.5 303.0Q166 275 166 243Q166 214 175.5 187.0Q185 160 202.5 138.5Q220 117 245.5 104.0Q271 91 303 91Q336 91 362.5 103.5Q389 116 407.5 137.0Q426 158 436.0 185.5Q446 213 446 243Q446 274 436.0 302.0Q426 330 407.5 351.0Q389 372 363.0 384.0Q337 396 304 396Z"/><path transform="translate(577 0)" d="M72 480H187V400H189Q209 442 245.0 468.0Q281 494 329 494Q336 494 344.0 493.5Q352 493 358 491V381Q346 384 337.5 385.0Q329 386 321 386Q280 386 255.0 371.0Q230 356 216.0 335.0Q202 314 197.0 292.0Q192 270 192 257V0H72Z"/><path transform="translate(886 0)" d="M370 61H367Q349 29 309.0 8.5Q269 -12 218 -12Q189 -12 157.5 -4.5Q126 3 99.5 20.5Q73 38 55.5 66.5Q38 95 38 137Q38 191 68.5 223.0Q99 255 147.0 272.0Q195 289 253.5 294.5Q312 300 368 300V312Q368 357 335.5 378.5Q303 400 258 400Q220 400 185.0 384.0Q150 368 127 345L65 418Q106 456 159.5 475.0Q213 494 268 494Q332 494 373.5 476.0Q415 458 439.0 429.0Q463 400 472.5 364.0Q482 328 482 292V0H370ZM368 219H341Q312 219 280.0 216.5Q248 214 221.0 205.5Q194 197 176.0 181.5Q158 166 158 139Q158 122 165.5 110.5Q173 99 185.0 92.0Q197 85 212.0 82.0Q227 79 242 79Q304 79 336.0 112.0Q368 145 368 202Z"/><path transform="translate(1381 0)" d="M0 480H131L257 130H259L386 480H513L322 0H194Z"/><path transform="translate(1839 0)" d="M72 480H187V400H189Q209 442 245.0 468.0Q281 494 329 494Q336 494 344.0 493.5Q352 493 358 491V381Q346 384 337.5 385.0Q329 386 321 386Q280 386 255.0 371.0Q230 356 216.0 335.0Q202 314 197.0 292.0Q192 270 192 257V0H72Z"/></g></svg></a>
+  <nav aria-label="Pages"><a href="changelog/">What’s new</a><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
+  <a class="btn btn--small" href="https://apps.apple.com/app/id6832640010">Get GRAVR</a>
 </div></header>
 <main id="main">
 
-<div class="tour">
-  <div class="tour__field" aria-hidden="true"><canvas></canvas></div>
-  <div class="tour__device" aria-hidden="true">
-    <div class="tour__scrim"></div>
-    <div class="tour__glow"></div>
-    <div class="wrap tour__grid">
-      <div class="phone">
-        <div class="phone__screen"><img src="img/01-logger.webp" alt="" width="804" height="1748"><canvas></canvas></div>
-        <span class="phone__island"></span>
+<section class="lift" aria-label="A set, from the bar to the log">
+  <div class="lift__pin">
+    <canvas class="lift__dots" aria-hidden="true"></canvas>
+    <picture><source srcset="img/squat/light/42.webp" media="(prefers-color-scheme: light)"><img class="lift__still" src="img/squat/dark/42.webp" alt="The athlete at the bottom of a barbell squat with 140 kg, thighs lit in orange" width="900" height="900" fetchpriority="high"></picture>
+    <canvas class="lift__body" aria-hidden="true"></canvas>
+    <div class="wrap lift__in">
+      <div class="steps">
+        <div class="step on">
+          <h1>The lifting log that shows the lift</h1>
+          <p class="say">See your next set with your weight on the bar. Do it, then log it with one tap.</p>
+          <a class="btn" href="https://apps.apple.com/app/id6832640010">Get it on the App Store</a>
+          <p class="note">Free for 14 days, then $9.99 once.</p>
+        </div>
+        <div class="step">
+          <h2>Your weight goes on the bar</h2>
+          <p class="say">Type 140 kg and the athlete lifts 140 kg, with the right plates on each side.</p>
+        </div>
+        <div class="step">
+          <h2>The working muscles light up</h2>
+          <p class="say">Turn the athlete to see the side you need, and copy the movement.</p>
+        </div>
+        <div class="step">
+          <h2>One tap logs it</h2>
+          <p class="say">Last time’s weight and reps are already filled in. The rest starts by itself, or waits for you.</p>
+        </div>
+        <div class="set" aria-hidden="true">
+          <div class="set__figures"><span data-kg>20</span><small>kg</small><i>×</i><span>5</span><small>reps</small></div>
+          <div class="set__bars"><span></span><span></span><span></span></div>
+          <div class="set__log">Log set 3</div>
+        </div>
       </div>
     </div>
   </div>
+</section>
 
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="hero__pin"><div class="wrap"><div class="hero__copy">
-      <h1 id="hero-h"><span class="ln"><span>Log every set.</span></span> <span class="ln"><span>Beat last week.</span></span></h1>
-      <p class="hero__lede">GRAVR is a workout and food log for iPhone and Apple Watch. Tap to log a set, see your week drawn in dots, and ask a coach that has read your log. No account, no ads, no tracking.</p>
-      <div class="hero__act">
-        <a class="btn" href="https://apps.apple.com/app/id6832640010">Get GRAVR on the App Store</a>
-        <p class="hero__note">One purchase. No subscription and no in-app purchases.</p>
-      </div>
-    </div></div></div>
-  </section>
+<section class="wrap pair" aria-labelledby="coach-h">
+  <div>
+    <h2 id="coach-h">A coach that has read every session</h2>
+    <p class="say">Ask why a lift has stalled, or ask for a drop set. It answers from your own log, shows you what it changed, and undoes it if you’d rather not.</p>
+    <p class="say">In the middle of a workout you can type, talk or take a picture of the machine in front of you.</p>
+    <p class="say">It runs on your iPhone where the iPhone can, or with an AI service you connect.</p>
+  </div>
+  <div class="phone"><video data-film="coach" muted loop playsinline preload="none" width="804" height="1748" aria-label="The coach writing an answer about a squat, with a table of the last three weeks"></video></div>
+</section>
 
-  <section class="features" aria-labelledby="features-h">
-    <div class="wrap features__grid">
-      <div class="features__list">
-        <h2 class="features__title" id="features-h">What it does</h2>
-        <span class="features__ind" aria-hidden="true"></span>
-        <article class="feature" data-shot="img/01-logger.webp">
-          <h3>Log a set in a tap</h3>
-          <p>Last time&#x27;s weight and reps are already there. Tap to log; the rest timer starts on its own, or waits for you. Swap, move or remove an exercise mid-session, with Undo.</p>
-          <noscript><img src="img/01-logger-sm.webp" alt="The logger on set 3 of a back squat, with the bar drawn plate by plate" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/07-hold.webp">
-          <h3>Sets of every kind</h3>
-          <p>Working sets, warm-ups, supersets and drop sets with every drop inside one set. Holds run on a stopwatch; carries, rows and runs take distance and time.</p>
-          <noscript><img src="img/07-hold-sm.webp" alt="A weighted plank running on a dot-matrix stopwatch" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/06-coach.webp">
-          <h3>A coach that has read your log</h3>
-          <p>Ask what you lifted last week or why a lift has stalled. Ask for a drop set or a new week and it shows exactly what will change before anything does.</p>
-          <noscript><img src="img/06-coach-sm.webp" alt="The coach answering a question about squat weight from three weeks of logged sets" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/03-train.webp">
-          <h3>Ready-made plans</h3>
-          <p>Start from one of ten plans, with or without kit, draft a week from your goal, or build your own by hand.</p>
-          <noscript><img src="img/03-train-sm.webp" alt="The Train page with today&#x27;s workout and the way in to Plans" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/09-exercise.webp">
-          <h3>665 exercises, animated</h3>
-          <p>Search by the name on the machine. Every movement has its animation, a plain name and a short definition, and works with no signal.</p>
-          <noscript><img src="img/09-exercise-sm.webp" alt="The bench press page with its animated figure and form guide" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/08-food.webp">
-          <h3>Food, counted</h3>
-          <p>What is left today, your protein, carbs and fat, and your usual meals to log again in a tap. Photograph a meal, describe it, or enter the numbers.</p>
-          <noscript><img src="img/08-food-sm.webp" alt="The Food page with calories, protein, carbs and fat for today" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/05-activity.webp">
-          <h3>On your wrist</h3>
-          <p>The Apple Watch app runs the session on your iPhone: log a set, turn the Crown to change the weight, feel the rest end. Workouts land in Apple Health.</p>
-          <noscript><img src="img/05-activity-sm.webp" alt="Activities from Apple Watch and Apple Health beside the lifting log" width="402" height="874" loading="lazy"></noscript>
-        </article>
-        <article class="feature" data-shot="img/04-review.webp">
-          <h3>See it add up</h3>
-          <p>Records caught as you set them. Your week&#x27;s load, estimated one-rep maxes, your streak and a wall of every session, drawn in dots.</p>
-          <noscript><img src="img/04-review-sm.webp" alt="The weekly review with sessions, records and load by day drawn in dots" width="402" height="874" loading="lazy"></noscript>
-        </article>
-      </div>
-    </div>
-  </section>
-</div>
+<section class="wrap pair pair--wide" aria-labelledby="data-h">
+  <div>
+    <p class="line">You’re <u>getting stronger</u> on fewer sets. Your <u>sleep</u> is holding.</p>
+    <h2 id="data-h" class="line__what">Your training in one sentence</h2>
+    <p class="say">Data opens with what your log says about you. Tap an underlined phrase to see the numbers behind it.</p>
+  </div>
+  <div class="phone"><picture><source srcset="img/data-light.webp" media="(prefers-color-scheme: light)"><img src="img/data-dark.webp" alt="The Data page: three rings, a sentence about the training, and the lift that proves it" width="804" height="1748" loading="lazy" decoding="async"></picture></div>
+</section>
+
+<section class="lifts" aria-labelledby="lifts-h">
+  <div class="wrap">
+    <h2 id="lifts-h">665 lifts, all in motion</h2>
+    <p class="say">Search by the name on the machine. Every one is on your iPhone and works without a signal.</p>
+  </div>
+  <ul class="lifts__row" tabindex="0" aria-label="Twelve of the lifts">
+    <li><picture><source srcset="img/lifts/barbell-deadlift-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/barbell-deadlift-dark.webp" alt="Barbell deadlift: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Barbell deadlift</li>
+    <li><picture><source srcset="img/lifts/standing-dumbbell-lateral-raise-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/standing-dumbbell-lateral-raise-dark.webp" alt="Dumbbell lateral raise: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Dumbbell lateral raise</li>
+    <li><picture><source srcset="img/lifts/pull-up-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/pull-up-dark.webp" alt="Pull-up: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Pull-up</li>
+    <li><picture><source srcset="img/lifts/flat-barbell-press-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/flat-barbell-press-dark.webp" alt="Bench press: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Bench press</li>
+    <li><picture><source srcset="img/lifts/kettlebell-swing-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/kettlebell-swing-dark.webp" alt="Kettlebell swing: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Kettlebell swing</li>
+    <li><picture><source srcset="img/lifts/standing-barbell-overhead-press-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/standing-barbell-overhead-press-dark.webp" alt="Overhead press: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Overhead press</li>
+    <li><picture><source srcset="img/lifts/bodyweight-bulgarian-split-squat-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/bodyweight-bulgarian-split-squat-dark.webp" alt="Bulgarian split squat: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Bulgarian split squat</li>
+    <li><picture><source srcset="img/lifts/bent-over-dumbbell-row-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/bent-over-dumbbell-row-dark.webp" alt="Bent-over dumbbell row: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Bent-over dumbbell row</li>
+    <li><picture><source srcset="img/lifts/parallel-bar-dip-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/parallel-bar-dip-dark.webp" alt="Parallel bar dip: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Parallel bar dip</li>
+    <li><picture><source srcset="img/lifts/barbell-hip-thrust-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/barbell-hip-thrust-dark.webp" alt="Barbell hip thrust: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Barbell hip thrust</li>
+    <li><picture><source srcset="img/lifts/standing-barbell-curl-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/standing-barbell-curl-dark.webp" alt="Barbell curl: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Barbell curl</li>
+    <li><picture><source srcset="img/lifts/hanging-leg-raise-light.webp" media="(prefers-color-scheme: light)"><img src="img/lifts/hanging-leg-raise-dark.webp" alt="Hanging leg raise: the athlete mid-lift, with the working muscles in orange" width="640" height="640" loading="lazy" decoding="async"></picture>Hanging leg raise</li>
+  </ul>
+</section>
+
+<section class="wrap pair pair--left" aria-labelledby="food-h">
+  <div>
+    <h2 id="food-h">Food that says what’s left</h2>
+    <p class="say">The big number is what you can still eat today. Under it are protein, carbs, fat and fiber.</p>
+    <p class="say">Photograph a meal, describe it, or type the calories. You check every item before it’s logged.</p>
+  </div>
+  <div class="phone"><picture><source srcset="img/food-light.webp" media="(prefers-color-scheme: light)"><img src="img/food-dark.webp" alt="The Food page with the calories left today and bars for protein, carbs, fat and fiber" width="804" height="1748" loading="lazy" decoding="async"></picture></div>
+</section>
 
 <section class="duo" aria-labelledby="duo-h">
   <div class="duo__pin">
     <div class="wrap duo__head">
-      <h2 id="duo-h">Made for iPhone Duo</h2>
-      <p>Closed, it is the logger on the cover. Open it like a book and the form guide sits beside your sets.</p>
+      <h2 id="duo-h">Opens with iPhone Duo</h2>
+      <p class="say">Closed, it’s your set. Open it and the athlete gets one side, your sets the other.</p>
     </div>
     <div class="duo__stage">
-      <img class="duo__poster" src="img/duo-poster.webp" alt="iPhone Duo open, with the form guide beside the set logger" width="1600" height="1202" loading="lazy" decoding="async">
-      <canvas class="duo__gl" role="img" aria-label="iPhone Duo: the logger on the cover display when closed, and across the inner display with the form guide when open" data-model="assets/duo.bin" data-cover="img/duo-cover.webp" data-open="img/duo-open.webp"></canvas>
+      <img class="duo__poster" src="img/duo-poster.webp" alt="iPhone Duo open, with the athlete on one side and the sets on the other" width="1600" height="1202" loading="lazy" decoding="async">
+      <canvas class="duo__gl" role="img" aria-label="iPhone Duo opening from the set on its cover to the athlete beside the sets inside" data-model="assets/duo.bin" data-cover="img/duo-cover.webp" data-open="img/duo-open.webp"></canvas>
     </div>
   </div>
 </section>
 
-<section class="rail-band" aria-labelledby="screens-h">
-  <div class="wrap rail-band__head">
-    <h2 id="screens-h">Ten screens, full size</h2>
-    <div class="rail-band__tools">
-      <p class="rail-band__hint">Drag to browse. Select a screen to open it.</p>
-      <button class="lb__btn" type="button" data-rail="-1" aria-label="Earlier screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-      <button class="lb__btn" type="button" data-rail="1" aria-label="Later screens"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-    </div>
-  </div>
-  <ul class="rail">
-    <li><a class="shot" href="img/01-logger.webp" data-title="Logger"><img src="img/01-logger-sm.webp" alt="The logger on set 3 of a back squat, with the bar drawn plate by plate" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/02-coachlive.webp" data-title="Live coach"><img src="img/02-coachlive-sm.webp" alt="The live coach raising the next set from 127.5 to 130 kg, with Undo" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/03-train.webp" data-title="Train"><img src="img/03-train-sm.webp" alt="The Train page with today&#x27;s Lower A workout and its preview" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/04-review.webp" data-title="Weekly review"><img src="img/04-review-sm.webp" alt="The weekly review with sessions, records and load by day drawn in dots" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/05-activity.webp" data-title="Activities"><img src="img/05-activity-sm.webp" alt="Activities from Apple Watch and Apple Health beside the lifting log" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/06-coach.webp" data-title="Coach"><img src="img/06-coach-sm.webp" alt="The coach answering a question about squat weight from three weeks of logged sets" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/07-hold.webp" data-title="Timed hold"><img src="img/07-hold-sm.webp" alt="A weighted plank running on a dot-matrix stopwatch" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/08-food.webp" data-title="Food"><img src="img/08-food-sm.webp" alt="The Food page with calories, protein, carbs and fat for today" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/09-exercise.webp" data-title="Exercise"><img src="img/09-exercise-sm.webp" alt="The bench press page with its animated figure and form guide" width="402" height="874" loading="lazy" decoding="async"></a></li>
-    <li><a class="shot" href="img/10-drop.webp" data-title="Drop set"><img src="img/10-drop-sm.webp" alt="The coach drawer proposing a drop set, ready to apply" width="402" height="874" loading="lazy" decoding="async"></a></li>
-  </ul>
+<section class="wrap more" aria-labelledby="more-h">
+  <h2 id="more-h">The rest of the gym bag</h2>
+  <dl>
+    <div><dt>Every kind of set</dt><dd>Warm-ups, drop sets, supersets, holds on a stopwatch, and carries and runs by distance and time.</dd></div>
+    <div><dt>Your own plates</dt><dd>Tell GRAVR what your gym has. Every weight it suggests is one you can load.</dd></div>
+    <div><dt>Ten plans to start from</dt><dd>Strength, muscle, full body or no equipment. Follow one, change it, or build your own week.</dd></div>
+    <div><dt>Your old log comes along</dt><dd>Bring your history from Strong, Hevy or a spreadsheet. You can take all of it back out.</dd></div>
+    <div><dt>Log from the Lock Screen</dt><dd>Tick off a set, add 15 seconds or end the rest without opening the app.</dd></div>
+    <div><dt>Say it</dt><dd>Tap the microphone and talk to the coach between sets. Your iPhone does the writing, and the sound goes nowhere.</dd></div>
+    <div><dt>Apple Health</dt><dd>Finished workouts are saved there. Sleep and body weight come in, if you allow it.</dd></div>
+    <div><dt>Light and dark</dt><dd>GRAVR follows your iPhone, or stays the way you set it.</dd></div>
+  </dl>
 </section>
 
-<section class="band" aria-labelledby="new-h">
-  <div class="wrap band__split">
-    <h2 id="new-h"><span class="sr">Version </span><span class="dots version version--home" aria-hidden="true">1.0</span><span class="sr">1.0</span></h2>
-    <div class="band__body">
-      <p class="band__lead">Version 1.0: a calm logger, a coach that writes your sets, ready-made plans, 665 animated exercises and a simple Food page.</p>
-      <a class="link" href="changelog/">Read the changelog</a>
-    </div>
-  </div>
+<section class="wrap yours" aria-labelledby="yours-h">
+  <h2 id="yours-h">Your log stays yours</h2>
+  <p class="say">No account, no ads and no tracking. It lives on your iPhone and backs up to your own private iCloud. If you connect an AI service, GRAVR asks before it sends the first thing. Export or erase everything whenever you like.</p>
+  <p class="say"><a href="privacy/">Read the privacy policy</a></p>
 </section>
 
-<section class="band" aria-labelledby="ai-h">
-  <div class="wrap">
-    <div class="band__split">
-      <h2 id="ai-h">Bring your own AI</h2>
-      <div class="band__body"><p class="band__lead">GRAVR has no AI subscription and no server of its own. Know this before you buy:</p></div>
-    </div>
-    <div class="ways">
-      <div><h3>Free, on your iPhone.</h3><p>On an iPhone with Apple Intelligence, the coach answers from your log and meals are read on the device. Nothing is sent anywhere.</p></div>
-      <div><h3>With a service you connect.</h3><p>To have the coach change your plan and write your sets, add an AI service of your own in You &rsaquo; Coach: any OpenAI-compatible service, with your own key. That service bills you itself; GRAVR adds nothing and asks before the first send.</p></div>
-      <div><h3>With no AI at all.</h3><p>Logging, plans, the library, Food by numbers, Data, the Watch app and widgets all work without it.</p></div>
-    </div>
-  </div>
+<section class="wrap end" aria-labelledby="end-h">
+  <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle class="hole" cx="50" cy="58" r="38"/></svg>
+  <h2 id="end-h">Your next set is waiting</h2>
+  <a class="btn" href="https://apps.apple.com/app/id6832640010">Get it on the App Store</a>
+  <p class="note">Free for 14 days, then $9.99 once. No subscription.</p>
 </section>
-
-<section class="band" aria-labelledby="yours-h">
-  <div class="wrap band__split">
-    <h2 id="yours-h">Yours</h2>
-    <div class="band__body">
-      <p class="band__lead">Your log lives on your iPhone and backs up to your own private iCloud. Export it or erase it whenever you like. The developer runs no server and never receives your data.</p>
-      <a class="link" href="privacy/">Privacy policy</a>
-    </div>
-  </div>
-</section>
-
-<section class="close" aria-labelledby="close-h">
-  <div class="wrap close__in">
-    <h2 id="close-h">GRAVR for iPhone and Apple Watch</h2>
-    <div class="hero__act">
-      <a class="btn" href="https://apps.apple.com/app/id6832640010">Get GRAVR on the App Store</a>
-      <p class="hero__note">One purchase. No subscription and no in-app purchases.</p>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer class="site-foot"><div class="wrap">
-  <a class="brand" href="./" aria-label="GRAVR, home"><svg viewBox="0 0 456 100" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" transform="matrix(1 0 -.075 1 8 0)"><path d="M94 84Q94 98 84 98C75 98 76 91 71 93Q61 99 46 99C18 99 0 80 0 51C0 20 21 1 51 1C69 1 85 9 90 20C95 32 81 40 72 32C65 25 60 22 50 22C33 22 23 34 23 51C23 68 33 79 49 79C59 79 67 75 71 68Q74 63 68 63H57C42 63 43 44 57 44H80Q94 44 94 58Z"/><path d="M102 86V18Q102 2 118 2H148C170 2 184 13 184 34Q184 52 166 61Q163 63 167 67L176 76Q183 83 188 72L213 15Q219 1 231 1Q244 1 250 15L279 82C286 99 265 105 259 90L256 83Q254 78 248 78H214Q208 78 206 83C202 92 195 99 182 99C161 99 154 79 143 69Q139 65 131 65Q125 65 125 71V86C125 103 102 103 102 86ZM125 29V40Q125 46 131 46H145C156 46 161 42 161 34C161 26 156 22 145 22H132Q125 22 125 29ZM228 31L219 55Q217 60 222 60H240Q245 60 243 55L234 31Q231 23 228 31Z"/><path d="M261 18C255 1 276 -5 283 10L305 68Q308 76 311 68L334 10C340 -5 362 2 356 18L327 84Q321 99 308 99Q295 99 289 84Z"/><path d="M363 86V18Q363 2 379 2H409C431 2 445 13 445 34Q445 52 427 61Q424 63 428 67C435 74 437 76 444 79C458 85 451 103 436 98C416 92 412 77 404 69Q400 65 392 65Q386 65 386 71V86C386 103 363 103 363 86ZM386 29V40Q386 46 392 46H406C417 46 422 42 422 34C422 26 417 22 406 22H393Q386 22 386 29Z"/></g></svg></a>
-  <nav aria-label="Footer"><a href="./">GRAVR</a><a href="changelog/">Changelog</a><a href="privacy/">Privacy</a><a href="support/">Support</a></nav>
+<footer class="foot"><div class="wrap">
+  <nav aria-label="All pages"><a href="./">Home</a><a href="changelog/">What’s new</a><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="https://github.com/methunrajmani85-del/gravr-app/issues">Ask a question</a></nav>
+  <p>The athlete is adapted from <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a> and <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>. The adapted model and its pictures are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The lifter and the numbers in the screenshots are made up.</p>
 </div></footer>
-<script src="assets/motion.js" defer></script>
-<script src="assets/tour.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/lift.js" defer></script>
 <script src="assets/duo.js" defer></script>
-<script src="assets/viewer.js" defer></script>
 </body>
 </html>
